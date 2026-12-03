@@ -6,7 +6,7 @@ I'm a student. Interested in cybersec and ML.
 -  Working on **Dice Kingdoms mods** and **Presentations/Slideshows related project**
 -  Learning **Machine Learning**
 -  Studying to become an **ML engineer**
-
+-  Maintainer at **[DiceModders](https://github.com/DiceModders)**
 ---
 
 ### 🛠️ My Tech Stack
