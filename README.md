@@ -13,8 +13,8 @@ I'm a student. Interested in cybersec and ML.
 
 | Category | Technologies |
 | --- | --- |
-| **Languages** | `C++`, `Python`, `Assembly basics`|
-| **Tools & Databases** | `Linux`, `Git`, `T-SQL` |
+| **Languages** | `C++`, `Python`, `Assembly basics`,  `T-SQL`|
+| **Tools & Databases** | `Linux`, `Git`, `PyCharm`, `Visual Studio`|
 
 ---
 
